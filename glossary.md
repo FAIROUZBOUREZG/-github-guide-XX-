@@ -9,4 +9,5 @@
 4. **Branch:** A separate line of work in a repository.
 
 5. **Commit:** A saved change in a repository.
-this glassery helps beginner undrestand git and githiub 
+   
+this glossery helps beginner understand Git and Githiub 
